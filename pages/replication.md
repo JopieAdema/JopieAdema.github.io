@@ -115,6 +115,22 @@ css:
 <details class="paper">
 <summary>
 <div>
+<div class="paper-title">The Impact of Ethnic Segregation on Schooling Outcomes in Mandate Palestine: A Reproducibility and Replicability Assessment of Panza (2020)</div>
+<div class="paper-outlet"><em>Replication of Panza (2020), Journal of Development Economics</em></div>
+<div class="paper-authors">with Florian Neubauer, Julian Rose, Gunther Bensch and Jörg Ankel-Peters</div>
+</div>
+</summary>
+<div class="paper-body">
+<div class="paper-links">
+<a href="https://hdl.handle.net/10419/344988"><em>I4R Discussion Paper 353</em></a>
+</div>
+<div class="paper-abstract">A study published in the Journal of Development Economics finding that segregation between Jews and Arabs in Mandate Palestine reduced school enrolment among Arabs builds its instrument on a coding error and erroneous data, which create an extreme outlier that drives the IV results. Once the error is corrected, the first stage is very weak and the 2SLS estimates are insignificant or of opposite sign. The non-IV associations are more mixed, and their significance is sensitive to inferential and analytical choices.</div>
+</div>
+</details>
+
+<details class="paper">
+<summary>
+<div>
 <div class="paper-title">Threat and Assimilation: Evidence from Refugees in Germany: Comment</div>
 <div class="paper-outlet"><em>Comment on Jaschke, Sardoschau and Tabellini (2025), Economic Journal &nbsp;&middot;&nbsp; Draft available upon request</em></div>
 </div>
