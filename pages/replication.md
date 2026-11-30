@@ -131,6 +131,19 @@ css:
 <details class="paper">
 <summary>
 <div>
+<div class="paper-title">Geographies of Discontent: A Reanalysis and Discussion</div>
+<div class="paper-outlet"><em>Comment on Cremaschi et al. (2024) &nbsp;&middot;&nbsp; Revise and resubmit at the American Journal of Political Science</em></div>
+<div class="paper-authors">with Jesse Frederik</div>
+</div>
+</summary>
+<div class="paper-body">
+<div class="paper-abstract">A study published in the American Journal of Political Science finding that a 2010 Italian reform obliging small municipalities to manage public services jointly raised far-right vote shares compares small with large municipalities, because the reform applied below a population threshold. Far-right support grew faster in smaller municipalities, also among those the reform did not cover, and the reform cannot be separated from this size gradient: letting the post-reform trend vary with population reduces the estimate to zero, and there is no discontinuity at the threshold. The same design yields significant placebo estimates in France, Switzerland, Germany and in Italian elections before the reform.</div>
+</div>
+</details>
+
+<details class="paper">
+<summary>
+<div>
 <div class="paper-title">Threat and Assimilation: Evidence from Refugees in Germany: Comment</div>
 <div class="paper-outlet"><em>Comment on Jaschke, Sardoschau and Tabellini (2025), Economic Journal &nbsp;&middot;&nbsp; Draft available upon request</em></div>
 </div>
