@@ -13,7 +13,7 @@ css:
 <details class="paper paper--pub">
 <summary>
 <div>
-<div class="pub-venue"><span class="pub-journal">Review of Economic Studies</span><span class="pub-cite">conditionally accepted</span></div>
+<div class="pub-venue"><span class="pub-journal">Review of Economic Studies</span><span class="pub-cite">accepted</span></div>
 <div class="paper-title">Immigrants and the Making of America: A Comment (2026)</div>
 </div>
 </summary>
@@ -130,6 +130,20 @@ css:
 </div>
 </details>
 
+<details class="paper paper--pub">
+<summary>
+<div>
+<div class="pub-venue"><span class="pub-journal">American Journal of Political Science</span><span class="pub-cite">revise &amp; resubmit</span></div>
+<div class="paper-title">Geographies of Discontent: A Reanalysis and Discussion (2026)</div>
+<div class="paper-outlet"><em>Comment on Cremaschi et al. (2024)</em></div>
+<div class="paper-authors">with Jesse Frederik</div>
+</div>
+</summary>
+<div class="paper-body">
+<div class="paper-abstract">A study published in the American Journal of Political Science finding that a 2010 Italian reform obliging small municipalities to manage public services jointly raised far-right vote shares compares small with large municipalities, because the reform applied below a population threshold. Far-right support grew faster in smaller municipalities, also among those the reform did not cover, and the reform cannot be separated from this size gradient: letting the post-reform trend vary with population reduces the estimate to zero, and there is no discontinuity at the threshold. The same design yields significant placebo estimates in France, Switzerland, Germany and in Italian elections before the reform.</div>
+</div>
+</details>
+
 <details class="paper">
 <summary>
 <div>
@@ -235,11 +249,6 @@ css:
 <div class="paper-item">
 <div class="paper-title">Stuck with Boys: Return Prospects and Integration of Ukrainian Refugee Families</div>
 <div class="paper-authors">with <a href="https://yvonnegiesing.wordpress.com/">Yvonne Giesing</a> and <a href="https://www.ifo.de/en/poutvaara-p">Panu Poutvaara</a></div>
-</div>
-
-<div class="paper-item">
-<div class="paper-title">Between Compassion and Contempt: Home Country Events and Hosts' Attitudes</div>
-<div class="paper-authors">with <a href="https://www.hwwi.org/en/person/padmaja-kadambi/">Padmaja Kadambi</a></div>
 </div>
 
 <p class="section-head">Other publications</p>
